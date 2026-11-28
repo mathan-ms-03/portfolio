@@ -2208,8 +2208,9 @@ textarea.form-control {
   }
 
   .navbar, .hero-section, .about-section, .skills-section,
-  .projects-section, .contact-section, .footer, .back-to-top,
-  .toast-container, .modal-header, .modal-footer, .ambient-glow {
+  .timeline-section, .projects-section, .cert-section, .contact-section, .footer,
+  .back-to-top, .toast-container, .modal-header, .modal-footer, .ambient-glow,
+  #projectModal {
     display: none !important;
   }
 
