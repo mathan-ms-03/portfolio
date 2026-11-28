@@ -156,6 +156,7 @@ function initNavigation() {
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
   const links = document.querySelectorAll('.nav-link');
+  const mobileNavItems = document.querySelectorAll('.mobile-nav-item[data-section]');
   const sections = document.querySelectorAll('section[id]');
 
   if (menuToggle && navLinks) {
@@ -182,10 +183,10 @@ function initNavigation() {
     });
   }
 
-  // Active section scroll spy
+  // Active section scroll spy (desktop nav + mobile bottom nav)
   window.addEventListener('scroll', () => {
-    let current = '';
-    const scrollPosition = window.pageYOffset + 120;
+    let current = 'hero';
+    const scrollPosition = window.pageYOffset + 160;
 
     sections.forEach(section => {
       const sectionTop = section.offsetTop;
@@ -200,6 +201,11 @@ function initNavigation() {
       if (link.getAttribute('href') === `#${current}`) {
         link.classList.add('active');
       }
+    });
+
+    mobileNavItems.forEach(item => {
+      const target = item.getAttribute('data-section');
+      item.classList.toggle('active', target === current);
     });
   }, { passive: true });
 }
