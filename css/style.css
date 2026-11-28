@@ -665,14 +665,14 @@ button, input, textarea {
 
 /* Hero Stats Counter Bar */
 .hero-stats {
-  margin-top: 2.75rem;
+  margin-top: 2rem;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
+  gap: 1.25rem;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
-  padding: 1.5rem 2rem;
+  padding: 1.2rem 1.75rem;
   backdrop-filter: blur(16px);
   box-shadow: var(--shadow-md);
 }
@@ -693,7 +693,7 @@ button, input, textarea {
 }
 
 .stat-number {
-  font-size: 2.25rem;
+  font-size: 1.95rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--text-highlight);
