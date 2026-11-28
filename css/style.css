@@ -2204,7 +2204,12 @@ textarea.form-control {
     gap: 1.5rem;
   }
 
+  .hero-content {
+    order: 1;
+  }
+
   .hero-visual {
+    order: 2;
     flex-wrap: wrap;
     gap: 0.65rem;
     padding-bottom: 0.25rem;
