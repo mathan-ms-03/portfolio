@@ -431,10 +431,19 @@ button, input, textarea {
    HERO SECTION
 =================================================================== */
 .hero-section {
+  width: 100%;
+  min-height: 100vh;
   padding-top: calc(var(--header-height) + 1.5rem);
   padding-bottom: 2.5rem;
+  display: flex;
+  align-items: center;
   position: relative;
   overflow: hidden;
+}
+
+.hero-section .container {
+  width: 100%;
+  max-width: 1360px;
 }
 
 .hero-grid {
